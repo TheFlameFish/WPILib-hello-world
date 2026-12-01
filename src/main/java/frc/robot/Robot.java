@@ -92,9 +92,6 @@ public class Robot extends LoggedRobot {
   /** This function is called periodically during operator control. */
   @Override
   public void teleopPeriodic() {
-    if (driverController.getAButtonPressed() == true) {
-      System.out.println("Hello, world!");
-    }
   }
 
   /** This function is called once when test mode is enabled. */
